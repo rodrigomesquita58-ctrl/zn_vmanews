@@ -1,0 +1,11 @@
+# Checklist de integração Instagram
+- Reutilizar aplicativo Meta existente; confirmar credencial n8n e identidade da conta profissional.
+- Guardar segredos exclusivamente no gerenciador de credenciais; nunca no Git.
+- Validar permissões e acesso sem publicar.
+- Renderizar arte final automaticamente e disponibilizar mídia compatível com API oficial.
+- Registrar evidências de fonte e licença; bloquear quando ausentes. Respeitar atribuições obrigatórias.
+- Implementar contador diário persistente, chave de idempotência e registro de identificador retornado pela Meta.
+- Consultar pausa global antes de qualquer efeito externo; falhar fechado.
+- Validar dry run e solicitar autorização da primeira publicação.
+- Só então ativar agenda proposta 07, 09, 12, 15, 18, 21h Brasília, máximo seis por dia; sem notícias elegíveis, não publicar.
+- Relatório às 22h; métricas reais após integração.
