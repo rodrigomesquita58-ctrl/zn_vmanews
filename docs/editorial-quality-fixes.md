@@ -1,0 +1,2 @@
+# Correções editoriais
+Filtro de títulos similares dentro do lote: quatro tokens comuns e similaridade mínima de 80%. Resumos iniciados pela manchete são omitidos. Arte exige URL original resolvida, imagem candidata e binário válido; rejeita URLs de favicon, logo e placeholder. Fila registra licença não verificada. Não constitui verificação factual nem autorização de uso. Pendente deduplicação entre execuções, logo original, testes visuais, score e publicador.
