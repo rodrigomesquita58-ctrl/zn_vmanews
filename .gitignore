@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+secrets/
+*.sqlite
+*.db
+node_modules/
+exports-private/
